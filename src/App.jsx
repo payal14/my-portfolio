@@ -7,7 +7,7 @@ import Education from './components/Education'
 import Certificates from './components/Certificates'
 import AboutSection from './components/AboutSection'
 import Experience from './components/Experience'
-import Projects from './components/projects'
+// import Projects from './components/projects'
 import ContactSection from './components/ContactSection'
 import Footer from './components/Footer'
 
@@ -29,7 +29,7 @@ import Footer from './components/Footer'
       <Certificates/>
       <AboutSection/>
       <Experience/>
-      <Projects/>
+      {/* <Projects/> */}
       <ContactSection/>
       <Footer/>
     </div>

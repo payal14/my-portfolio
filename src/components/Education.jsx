@@ -6,7 +6,7 @@ const Education = () => {
 
     const educationData=[
         {id:1,
-        degree: 'Bachlour in Engineering',
+        degree: 'Bachelor in Engineering',
             institution:'KDK college of Engineering',
             duration:'2009-2013',
             details:''

@@ -1,6 +1,6 @@
 import { Download } from 'lucide-react'
 import React from 'react'
-import hero from '../assets/hero.png'
+import profile from '../assets/profile.jpeg'
 
  const HeroSection = () => {
   return (
@@ -55,7 +55,7 @@ import hero from '../assets/hero.png'
                             <div className='absolute z-0 top-1/2 -tranlate-y-1/2 w-5/6 right-0 h-[calc(80%+20px)] bg-linear-to-r opacity-25 from-[#0c64ac] to-primary blur-2xl'>
                             </div>
                             <div className='absolute h-full z-10 p-2 -translate-y-1/2 top-1/2 lg:right-3 md:right-40 sm:right-16 rounded-[30%_70%_70%_30%/30%_30%_70%_70%] shadow-lg border border-cyan-500'>
-                            <img src={hero}
+                            <img src={profile}
                             alt="hero pic"
                             width="500"
                             height="auto"
